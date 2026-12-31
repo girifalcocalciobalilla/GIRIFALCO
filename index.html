@@ -15,8 +15,8 @@ h2{font-size:32px}
 h1 span{color:#ffd400}
 .sub{color:#e10600;font-weight:bold;letter-spacing:3px}
 .slogan{color:#ccc;font-style:italic}
-nav{position:sticky;top:0;background:#000;padding:14px;text-align:center}
-nav a{color:#fff;text-decoration:none;margin:0 10px;font-weight:bold}
+nav{position:sticky;top:0;background:#000;padding:14px;text-align:center;border-bottom:2px solid #e10600}
+nav a{color:#ffd400;text-decoration:none;margin:0 10px;font-weight:bold;letter-spacing:1px}
 section{max-width:800px;margin:auto;padding:35px 20px}
 h2{color:#ffd400;border-left:5px solid #e10600;padding-left:12px}
 table{width:100%;border-collapse:collapse;background:#1a1a1a}
@@ -47,6 +47,14 @@ header p{background:linear-gradient(180deg,#fff7ae 0%,#ffd400 30%,#ff7b00 60%,#e
 #ultime-sfide summary::-webkit-details-marker{display:none}
 #ultime-sfide summary::after{content:"";position:absolute;right:2px;top:4px;width:0;height:0;border-top:6px solid transparent;border-bottom:6px solid transparent;border-left:9px solid #fff;transition:transform .2s}
 #ultime-sfide details[open] summary::after{transform:rotate(90deg)}
+nav a:nth-child(odd){color:#ff2a1f}
+nav a:nth-child(even){color:#2e9bff}
+#ultime-sfide h2{border-left-color:#e10600}
+#classifica-titolo{border-left-color:#2e9bff}
+#video h2{border-left-color:#e10600}
+#regolamento h2{border-left-color:#2e9bff}
+.rosso{color:#ff2a1f;font-weight:bold}
+.blu{color:#2e9bff;font-weight:bold}
 </style>
 </head>
 <body>
@@ -64,45 +72,45 @@ header p{background:linear-gradient(180deg,#fff7ae 0%,#ffd400 30%,#ff7b00 60%,#e
 
 <h3>1ª GIORNATA</h3>
 <details style="background:#111;border:1px solid #f5c400;border-radius:8px;padding:12px 15px;margin-bottom:8px;text-align:left">
-<summary style="cursor:pointer"><strong style="color:#f5c400">LUN</strong> · TERMINATOR <strong style="color:#f5c400">2-1</strong> GLADIATORI</summary>
+<summary style="cursor:pointer"><strong style="color:#f5c400">LUN</strong> · <span class="rosso">TERMINATOR</span> <strong style="color:#f5c400">2-1</strong> <span class="blu">GLADIATORI</span></summary>
 <div style="margin-top:10px;line-height:1.7">
 Set: 3-1, 2-3, 3-0<br>
 Punti: 2 a TERMINATOR, 1 ai GLADIATORI<br>
 <a href="https://www.youtube.com/watch?v=XXXX" target="_blank" rel="noopener" style="color:#f5c400">▶ Riguarda la partita</a>
 </div>
 </details>
-<div class="card" style="margin-bottom:8px;text-align:left"><strong style="color:#f5c400">MAR</strong> · ------ vs ------</div>
-<div class="card" style="margin-bottom:8px;text-align:left"><strong style="color:#f5c400">MER</strong> · ------ vs ------</div>
-<div class="card" style="margin-bottom:8px;text-align:left"><strong style="color:#f5c400">GIO</strong> · ------ vs ------</div>
-<div class="card" style="margin-bottom:8px;text-align:left"><strong style="color:#f5c400">VEN</strong> · ------ vs ------</div>
+<div class="card" style="margin-bottom:8px;text-align:left"><strong style="color:#f5c400">MAR</strong> · <span class="rosso">------</span> vs <span class="blu">------</span></div>
+<div class="card" style="margin-bottom:8px;text-align:left"><strong style="color:#f5c400">MER</strong> · <span class="rosso">------</span> vs <span class="blu">------</span></div>
+<div class="card" style="margin-bottom:8px;text-align:left"><strong style="color:#f5c400">GIO</strong> · <span class="rosso">------</span> vs <span class="blu">------</span></div>
+<div class="card" style="margin-bottom:8px;text-align:left"><strong style="color:#f5c400">VEN</strong> · <span class="rosso">------</span> vs <span class="blu">------</span></div>
 
 <h3>2ª GIORNATA</h3>
-<div class="card" style="margin-bottom:8px;text-align:left"><strong style="color:#f5c400">LUN</strong> · ------ vs ------</div>
-<div class="card" style="margin-bottom:8px;text-align:left"><strong style="color:#f5c400">MAR</strong> · ------ vs ------</div>
-<div class="card" style="margin-bottom:8px;text-align:left"><strong style="color:#f5c400">MER</strong> · ------ vs ------</div>
-<div class="card" style="margin-bottom:8px;text-align:left"><strong style="color:#f5c400">GIO</strong> · ------ vs ------</div>
-<div class="card" style="margin-bottom:8px;text-align:left"><strong style="color:#f5c400">VEN</strong> · ------ vs ------</div>
+<div class="card" style="margin-bottom:8px;text-align:left"><strong style="color:#f5c400">LUN</strong> · <span class="rosso">------</span> vs <span class="blu">------</span></div>
+<div class="card" style="margin-bottom:8px;text-align:left"><strong style="color:#f5c400">MAR</strong> · <span class="rosso">------</span> vs <span class="blu">------</span></div>
+<div class="card" style="margin-bottom:8px;text-align:left"><strong style="color:#f5c400">MER</strong> · <span class="rosso">------</span> vs <span class="blu">------</span></div>
+<div class="card" style="margin-bottom:8px;text-align:left"><strong style="color:#f5c400">GIO</strong> · <span class="rosso">------</span> vs <span class="blu">------</span></div>
+<div class="card" style="margin-bottom:8px;text-align:left"><strong style="color:#f5c400">VEN</strong> · <span class="rosso">------</span> vs <span class="blu">------</span></div>
 
 <h3>3ª GIORNATA</h3>
-<div class="card" style="margin-bottom:8px;text-align:left"><strong style="color:#f5c400">LUN</strong> · ------ vs ------</div>
-<div class="card" style="margin-bottom:8px;text-align:left"><strong style="color:#f5c400">MAR</strong> · ------ vs ------</div>
-<div class="card" style="margin-bottom:8px;text-align:left"><strong style="color:#f5c400">MER</strong> · ------ vs ------</div>
-<div class="card" style="margin-bottom:8px;text-align:left"><strong style="color:#f5c400">GIO</strong> · ------ vs ------</div>
-<div class="card" style="margin-bottom:8px;text-align:left"><strong style="color:#f5c400">VEN</strong> · ------ vs ------</div>
+<div class="card" style="margin-bottom:8px;text-align:left"><strong style="color:#f5c400">LUN</strong> · <span class="rosso">------</span> vs <span class="blu">------</span></div>
+<div class="card" style="margin-bottom:8px;text-align:left"><strong style="color:#f5c400">MAR</strong> · <span class="rosso">------</span> vs <span class="blu">------</span></div>
+<div class="card" style="margin-bottom:8px;text-align:left"><strong style="color:#f5c400">MER</strong> · <span class="rosso">------</span> vs <span class="blu">------</span></div>
+<div class="card" style="margin-bottom:8px;text-align:left"><strong style="color:#f5c400">GIO</strong> · <span class="rosso">------</span> vs <span class="blu">------</span></div>
+<div class="card" style="margin-bottom:8px;text-align:left"><strong style="color:#f5c400">VEN</strong> · <span class="rosso">------</span> vs <span class="blu">------</span></div>
 
 <h3>4ª GIORNATA</h3>
-<div class="card" style="margin-bottom:8px;text-align:left"><strong style="color:#f5c400">LUN</strong> · ------ vs ------</div>
-<div class="card" style="margin-bottom:8px;text-align:left"><strong style="color:#f5c400">MAR</strong> · ------ vs ------</div>
-<div class="card" style="margin-bottom:8px;text-align:left"><strong style="color:#f5c400">MER</strong> · ------ vs ------</div>
-<div class="card" style="margin-bottom:8px;text-align:left"><strong style="color:#f5c400">GIO</strong> · ------ vs ------</div>
-<div class="card" style="margin-bottom:8px;text-align:left"><strong style="color:#f5c400">VEN</strong> · ------ vs ------</div>
+<div class="card" style="margin-bottom:8px;text-align:left"><strong style="color:#f5c400">LUN</strong> · <span class="rosso">------</span> vs <span class="blu">------</span></div>
+<div class="card" style="margin-bottom:8px;text-align:left"><strong style="color:#f5c400">MAR</strong> · <span class="rosso">------</span> vs <span class="blu">------</span></div>
+<div class="card" style="margin-bottom:8px;text-align:left"><strong style="color:#f5c400">MER</strong> · <span class="rosso">------</span> vs <span class="blu">------</span></div>
+<div class="card" style="margin-bottom:8px;text-align:left"><strong style="color:#f5c400">GIO</strong> · <span class="rosso">------</span> vs <span class="blu">------</span></div>
+<div class="card" style="margin-bottom:8px;text-align:left"><strong style="color:#f5c400">VEN</strong> · <span class="rosso">------</span> vs <span class="blu">------</span></div>
 
 <h3>5ª GIORNATA</h3>
-<div class="card" style="margin-bottom:8px;text-align:left"><strong style="color:#f5c400">LUN</strong> · ------ vs ------</div>
-<div class="card" style="margin-bottom:8px;text-align:left"><strong style="color:#f5c400">MAR</strong> · ------ vs ------</div>
-<div class="card" style="margin-bottom:8px;text-align:left"><strong style="color:#f5c400">MER</strong> · ------ vs ------</div>
-<div class="card" style="margin-bottom:8px;text-align:left"><strong style="color:#f5c400">GIO</strong> · ------ vs ------</div>
-<div class="card" style="margin-bottom:8px;text-align:left"><strong style="color:#f5c400">VEN</strong> · ------ vs ------</div>
+<div class="card" style="margin-bottom:8px;text-align:left"><strong style="color:#f5c400">LUN</strong> · <span class="rosso">------</span> vs <span class="blu">------</span></div>
+<div class="card" style="margin-bottom:8px;text-align:left"><strong style="color:#f5c400">MAR</strong> · <span class="rosso">------</span> vs <span class="blu">------</span></div>
+<div class="card" style="margin-bottom:8px;text-align:left"><strong style="color:#f5c400">MER</strong> · <span class="rosso">------</span> vs <span class="blu">------</span></div>
+<div class="card" style="margin-bottom:8px;text-align:left"><strong style="color:#f5c400">GIO</strong> · <span class="rosso">------</span> vs <span class="blu">------</span></div>
+<div class="card" style="margin-bottom:8px;text-align:left"><strong style="color:#f5c400">VEN</strong> · <span class="rosso">------</span> vs <span class="blu">------</span></div>
 </section>
 <h2 id="classifica-titolo">CLASSIFICA 📊</h2>
 <p>Vittoria 2-0: 3 punti. Vittoria alla bella: 2 punti e 1 punto. Le prime 4 coppie vanno alla Final Four.</p>
