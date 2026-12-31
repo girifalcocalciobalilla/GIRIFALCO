@@ -55,11 +55,13 @@ nav a:nth-child(even){color:#2e9bff}
 #regolamento h2{border-left-color:#2e9bff}
 .rosso{color:#ff2a1f;font-weight:bold}
 .blu{color:#2e9bff;font-weight:bold}
-nav{display:flex;justify-content:center;gap:12px;flex-wrap:wrap}
-nav a{position:relative;z-index:0;font-family:'Slackey',sans-serif;font-size:13px;margin:0;padding:6px 8px;background:none;text-shadow:0 0 8px rgba(255,255,255,.8),0 0 18px rgba(255,255,255,.5)}
-nav a::before{content:"";position:absolute;inset:-4px -8px;z-index:-1;background:radial-gradient(ellipse at 30% 50%,rgba(255,255,255,.75),transparent 60%),radial-gradient(ellipse at 70% 40%,rgba(255,255,255,.6),transparent 60%),radial-gradient(ellipse at 50% 70%,rgba(255,255,255,.5),transparent 65%);filter:blur(7px);animation:fumo 2.6s ease-in-out infinite alternate}
+nav{display:flex;justify-content:center;gap:4px;flex-wrap:nowrap}
+nav a{position:relative;z-index:0;font-family:'Slackey',sans-serif;font-size:12px;margin:0;padding:6px 3px;background:none;text-shadow:none}
+nav a:nth-child(odd){color:#d40000}
+nav a:nth-child(even){color:#0057d9}
+nav a::before{content:"";position:absolute;inset:-4px -8px;z-index:-1;background:radial-gradient(ellipse at 30% 50%,rgba(255,255,255,.45),transparent 60%),radial-gradient(ellipse at 70% 40%,rgba(255,255,255,.35),transparent 60%),radial-gradient(ellipse at 50% 70%,rgba(255,255,255,.3),transparent 65%);filter:blur(9px);animation:fumo 2.6s ease-in-out infinite alternate}
 nav a:nth-child(even)::before{animation-delay:1.3s}
-@keyframes fumo{from{transform:translate(-2px,1px) scale(1);opacity:.65}to{transform:translate(2px,-2px) scale(1.12);opacity:.95}}
+@keyframes fumo{from{transform:translate(-2px,1px) scale(1);opacity:.55}to{transform:translate(2px,-2px) scale(1.12);opacity:.8}}
 </style>
 </head>
 <body>
