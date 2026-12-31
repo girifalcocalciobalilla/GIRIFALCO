@@ -41,10 +41,13 @@ header{background:linear-gradient(rgba(0,0,0,.45),rgba(0,0,0,.25) 45%,rgba(0,0,0
 h1{background:radial-gradient(ellipse at center,rgba(0,0,0,.8) 30%,transparent 72%);padding:15px 10px;text-shadow:0 0 18px #000,0 0 35px #000}
 header p{background:radial-gradient(ellipse at center,rgba(0,0,0,.8) 30%,transparent 72%);padding:8px 10px}
 header p{background:linear-gradient(180deg,#fff7ae 0%,#ffd400 30%,#ff7b00 60%,#e10600 100%);background-size:100% 200%;-webkit-background-clip:text;background-clip:text;color:transparent!important;text-shadow:none!important;animation:fuoco .35s ease-in-out infinite alternate;filter:drop-shadow(0 0 6px #ff7b00) drop-shadow(0 0 18px #e10600)}
-@keyframes fuoco{from{background-position:50% 0%;filter:drop-shadow(0 0 5px #ff7b00) drop-shadow(0 0 14px #e10600)}to{background-position:50% 60%;filter:drop-shadow(0 0 10px #ffd400) drop-shadow(0 0 26px #ff3d00)}}#ultime-sfide .card{padding:12px 15px}#ultime-sfide summary{list-style:none;position:relative;padding-right:25px}
+@keyframes fuoco{from{background-position:50% 0%;filter:drop-shadow(0 0 5px #ff7b00) drop-shadow(0 0 14px #e10600)}to{background-position:50% 60%;filter:drop-shadow(0 0 10px #ffd400) drop-shadow(0 0 26px #ff3d00)}}
+#ultime-sfide .card{padding:12px 15px}
+#ultime-sfide summary{list-style:none;position:relative;padding-right:25px;white-space:nowrap;overflow:hidden}
 #ultime-sfide summary::-webkit-details-marker{display:none}
 #ultime-sfide summary::after{content:"";position:absolute;right:2px;top:4px;width:0;height:0;border-top:6px solid transparent;border-bottom:6px solid transparent;border-left:9px solid #fff;transition:transform .2s}
-#ultime-sfide details[open] summary::after{transform:rotate(90deg)}</style>
+#ultime-sfide details[open] summary::after{transform:rotate(90deg)}
+</style>
 </head>
 <body>
 <header style="padding:25px 20px 20px">
@@ -60,16 +63,6 @@ header p{background:linear-gradient(180deg,#fff7ae 0%,#ffd400 30%,#ff7b00 60%,#e
 <p>5 sfide a coppia, calendario da sorteggio in base al livello di gioco. Sfide dal lunedì al venerdì, inizio tassativo ore 21:00.</p>
 
 <h3>1ª GIORNATA</h3>
-<!-- ESEMPIO SFIDA GIOCATA: copia questo blocco details al posto della riga del giorno
-<details style="background:#111;border:1px solid #f5c400;border-radius:8px;padding:12px;margin-bottom:8px;text-align:left">
-<summary style="cursor:pointer"><strong style="color:#f5c400">LUNEDÌ</strong> · TERMINATOR vs GLADIATORI <strong style="color:#f5c400">2-1</strong></summary>
-<div style="margin-top:10px;line-height:1.7">
-Set: 3-1, 2-3, 3-0<br>
-Punti: 2 a TERMINATOR, 1 ai GLADIATORI<br>
-<a href="https://www.youtube.com/watch?v=XXXX" target="_blank" rel="noopener" style="color:#f5c400">▶ Riguarda la partita</a>
-</div>
-</details>
--->
 <details style="background:#111;border:1px solid #f5c400;border-radius:8px;padding:12px 15px;margin-bottom:8px;text-align:left">
 <summary style="cursor:pointer"><strong style="color:#f5c400">LUNEDÌ</strong> · TERMINATOR vs GLADIATORI <strong style="color:#f5c400">2-1</strong></summary>
 <div style="margin-top:10px;line-height:1.7">
@@ -263,6 +256,20 @@ const righe=csv.trim().split("\n").slice(1).map(r=>r.split(","));
 righe.sort((a,b)=>b[4]-a[4]);
 document.getElementById("classifica").innerHTML=righe.map((r,i)=>`<tr><td>${i+1}</td><td>${r[1]}</td><td>${r[2]}</td><td>${r[3]}</td><td>${r[4]}</td></tr>`).join("");
 });
+</script>
+<script>
+function adatta(){
+  document.querySelectorAll('#ultime-sfide summary').forEach(s=>{
+    let f=16;
+    s.style.fontSize=f+'px';
+    while(s.scrollWidth>s.clientWidth && f>9){
+      f-=.5;
+      s.style.fontSize=f+'px';
+    }
+  });
+}
+addEventListener('load',adatta);
+addEventListener('resize',adatta);
 </script>
 </body>
 </html>
