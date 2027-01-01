@@ -82,6 +82,17 @@ nav::after{content:"";position:absolute;bottom:7px;left:2%;width:80px;height:6px
 #regolamento .ufficiale li::before{content:"• "}
 #classifica td:first-child{color:#ffd400;font-weight:bold}
 th:nth-child(2){text-align:left}
+nav::before,nav::after{display:none}
+nav{padding-bottom:14px}
+nav a{animation-duration:1.8s;animation-iteration-count:infinite}
+nav a:nth-child(1){animation-name:accendi1}
+nav a:nth-child(2){animation-name:accendi2}
+nav a:nth-child(3){animation-name:accendi3}
+nav a:nth-child(4){animation-name:accendi4}
+@keyframes accendi1{0%,100%{filter:brightness(2);text-shadow:0 0 10px currentColor,0 0 24px currentColor}17%,83%{filter:brightness(1)}}
+@keyframes accendi2{0%,33%,67%,100%{filter:brightness(1)}17%,83%{filter:brightness(2);text-shadow:0 0 10px currentColor,0 0 24px currentColor}}
+@keyframes accendi3{17%,50%,83%{filter:brightness(1)}33%,67%{filter:brightness(2);text-shadow:0 0 10px currentColor,0 0 24px currentColor}}
+@keyframes accendi4{33%,67%{filter:brightness(1)}50%{filter:brightness(2);text-shadow:0 0 10px currentColor,0 0 24px currentColor}}
 </style>
 </head>
 <body>
