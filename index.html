@@ -80,6 +80,7 @@ nav::after{content:"";position:absolute;bottom:7px;left:2%;width:80px;height:6px
 #classifica tr:nth-child(even) td:nth-child(2){color:#fff}
 #regolamento .ufficiale ul{padding-left:0;list-style:none;margin:0}
 #regolamento .ufficiale li::before{content:"• "}
+#classifica td:first-child{color:#ffd400;font-weight:bold}
 </style>
 </head>
 <body>
@@ -140,8 +141,8 @@ Punti: 2 a TERMINATOR, 1 ai GLADIATORI<br>
 <h2 id="classifica-titolo">CLASSIFICA 📊</h2>
 <p>Vittoria 2-0: 3 punti. Vittoria alla bella: 2 punti e 1 punto. Le prime 4 coppie vanno alla Final Four.</p>
 <table>
-<thead><tr><th>#</th><th>COPPIA</th><th>GIOCATORI</th><th>SFIDE</th><th>PUNTI</th></tr></thead>
-<tbody id="classifica"><tr><td colspan="5">Caricamento...</td></tr></tbody>
+<thead><tr><th>#</th><th>COPPIA</th><th>SFIDE</th><th>GF</th><th>GS</th><th>PUNTI</th></tr></thead>
+<tbody id="classifica"><tr><td colspan="6">Caricamento...</td></tr></tbody>
 </table>
 </section>
 <section id="video">
@@ -230,8 +231,8 @@ Buon gioco a tutti! ⚽</div>
 fetch("https://docs.google.com/spreadsheets/d/10c90fceFgB2gQEuCYNC3fxiJRvatiFcx_WEu4SLw7FQ/export?format=csv")
 .then(r=>r.text()).then(csv=>{
 const righe=csv.trim().split("\n").slice(1).map(r=>r.split(","));
-righe.sort((a,b)=>b[4]-a[4]);
-document.getElementById("classifica").innerHTML=righe.map((r,i)=>`<tr><td>${i+1}</td><td>${r[1]}</td><td>${r[2]}</td><td>${r[3]}</td><td>${r[4]}</td></tr>`).join("");
+righe.sort((a,b)=>(b[4]-a[4])||((b[5]-b[6])-(a[5]-a[6]))||(b[5]-a[5]));
+document.getElementById("classifica").innerHTML=righe.map((r,i)=>`<tr><td>${i+1}</td><td>${r[1]}<br><span style="color:#aaa;font-size:11px">${r[2]}</span></td><td>${r[3]}</td><td>${r[5]}</td><td>${r[6]}</td><td>${r[4]}</td></tr>`).join("");
 });
 </script>
 <script>
